@@ -343,16 +343,10 @@
       pill.className = 'title-pill';
       pill.dataset.title = title.id;
       pill.setAttribute('aria-pressed', 'false');
-      pill.style.setProperty('--dot', title.accent);
 
       const name = document.createElement('span');
       name.className = 'pill-name';
 
-      const dot = document.createElement('span');
-      dot.className = 'pill-dot';
-      dot.setAttribute('aria-hidden', 'true');
-
-      name.appendChild(dot);
       name.appendChild(document.createTextNode(title.name));
 
       const price = document.createElement('span');

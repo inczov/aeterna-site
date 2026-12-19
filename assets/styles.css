@@ -211,14 +211,6 @@ button {
   opacity: 0.7;
 }
 
-.ip-dot {
-  width: 6px;
-  height: 6px;
-  flex: none;
-  border-radius: 50%;
-  background: var(--accent-line);
-}
-
 .menu-toggle {
   display: none;
 }
@@ -672,19 +664,9 @@ h2 em {
 
 .phase-marker::before {
   content: "";
-  width: 22px;
-  height: 22px;
-  border: 1px solid #5c6069;
-  border-radius: 50%;
-  background: var(--bg);
-}
-
-.phase-marker span {
-  position: absolute;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent-line);
+  width: 16px;
+  height: 1px;
+  background: #5c6069;
 }
 
 .phase-day {
@@ -815,14 +797,6 @@ h2 em {
   align-items: center;
   gap: 9px;
   min-width: 0;
-}
-
-.pill-dot {
-  width: 8px;
-  height: 8px;
-  flex: none;
-  border-radius: 50%;
-  background: var(--dot, #fff);
 }
 
 .title-pill .pill-price {
@@ -1518,7 +1492,6 @@ h2 em {
 .hero h1 span{color:#828282}
 .hero .lead{font-size:16.5px;color:#b8b8b8;max-width:560px;line-height:1.75}
 .pill{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid rgba(255,255,255,.1);border-radius:99px;font-size:11.5px;color:#b8b8b8;background:rgba(255,255,255,.02)}
-.pill .dot{width:6px;height:6px;border-radius:50%;background:#4cc38a;box-shadow:0 0 10px #4cc38a}
 .cta{display:flex;gap:12px;margin-top:38px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:44px;padding:0 20px;border:1px solid rgba(255,255,255,.1);border-radius:11px;font-size:13px;font-weight:600;transition:transform .24s cubic-bezier(.22,1,.36,1),background .2s,border-color .2s,color .2s}
 .btn:hover{transform:translateY(-3px)}
