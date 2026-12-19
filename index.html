@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <script>
+    (function () {
+      var u = new URL(window.location.href);
+      if (u.searchParams.get('v') !== '20261219b') {
+        u.searchParams.set('v', '20261219b');
+        window.location.replace(u.href);
+      }
+    })();
+  </script>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>aeterna.fun (1.13-26.3)</title>
+  <meta name="description" content="Aeterna - сервер Minecraft. Ванильный сервер для выживания с друзьями, без лишних плагинов и приватов. Старт 01.01.2027 в 20:00 по МСК. IP: aeterna.fun.">
+  <meta name="theme-color" content="#0e0f12">
+  <link rel="canonical" href="https://aeterna.fun/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://aeterna.fun/">
+  <meta property="og:site_name" content="Aeterna">
+  <meta property="og:title" content="aeterna.fun (1.13-26.3)">
+  <meta property="og:description" content="Aeterna - сервер Minecraft.
+Ванильный сервер для выживания с друзьями, без лишних плагинов и приватов.
+Старт 01.01.2027 в 20:00 по МСК.
+IP: aeterna.fun">
+  <meta property="og:image" content="https://aeterna.fun/assets/brand-icon.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Aeterna",
+    "url": "https://aeterna.fun/",
+    "inLanguage": "ru",
+    "description": "Aeterna - сервер Minecraft. Ванильный сервер для выживания с друзьями. Старт 01.01.2027 в 20:00 по МСК. IP: aeterna.fun."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Aeterna - на главную">
+      <img src="assets/brand-icon.png" width="32" height="32" alt="">
+      <span class="brand-word">Aeterna</span>
+    </a>
+
+    <nav class="nav" aria-label="Информация">
+      <a href="launcher/">Aeterna Launcher</a>
+      <button type="button" data-info="rules">Правила</button>
+      <button type="button" data-info="mods">Разрешённые клиенты и моды</button>
+    </nav>
+
+    <div class="header-actions">
+      <button class="ip-button" type="button" data-copy-ip aria-label="Скопировать адрес сервера aeterna.fun">
+        <span class="ip-dot" aria-hidden="true"></span>
+        <span>aeterna.fun</span>
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="5.2" y="5.2" width="8" height="8" rx="1.6" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M10.8 5.2V4.2a1.6 1.6 0 0 0-1.6-1.6H4.2a1.6 1.6 0 0 0-1.6 1.6v5a1.6 1.6 0 0 0 1.6 1.6h1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="menu-toggle-label">меню</span>
+        <span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="launcher/">Aeterna Launcher</a>
+    <button type="button" data-info="rules">Правила</button>
+    <button type="button" data-info="mods">Разрешённые клиенты и моды</button>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="pill"><span class="dot"></span> SMP · 1.13+ · старт 01.01.2027</span>
+        <h1 id="hero-title">Aeterna<br /><span>- сервер Minecraft.</span></h1>
+        <p class="lead">Ванильный сервер для выживания с друзьями, без лишних плагинов и приватов.</p>
+        <div class="cta">
+          <button class="btn primary big" type="button" data-copy-ip>Скопировать IP</button>
+          <a class="btn ghost big" href="#titles">Титулы</a>
+        </div>
+        <div class="meta-row">
+          <span>IP: aeterna.fun</span><i></i><span>Java 1.13+</span><i></i><span>100 игроков</span><i></i><span>20:00 МСК</span>
+        </div>
+      </div>
+      <div class="hero-shot reveal" id="heroScreenshot">
+        <div class="shot-window">
+          <img src="assets/hero-bg.png" alt="Мир Aeterna" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section countdown-section" aria-label="До открытия сервера">
+      <div class="section-head reveal">
+        <span class="kicker">до открытия</span>
+        <h2>01.01.2027 · 20:00 МСК</h2>
+      </div>
+      <div class="countdown" id="hero-countdown">
+        <div class="countdown-item">
+          <span class="countdown-num" data-days>--</span>
+          <span class="countdown-unit" data-unit="days">дней</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" data-hours>--</span>
+          <span class="countdown-unit" data-unit="hours">часов</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" data-minutes>--</span>
+          <span class="countdown-unit" data-unit="minutes">минут</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" data-seconds>--</span>
+          <span class="countdown-unit" data-unit="seconds">секунд</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="titles section" id="titles" aria-labelledby="titles-title">
+      <div class="titles-inner">
+        <div class="section-head two">
+          <div>
+            <p class="eyebrow">титулы</p>
+            <h2 id="titles-title">Титулы для чата<br><em>и списка игроков.</em></h2>
+          </div>
+          <p class="section-note">Девять титулов: восемь готовых и кастомный. Выбери вариант, укажи ник и посмотри, как он будет выглядеть в чате.</p>
+        </div>
+
+        <div class="title-workspace">
+          <div class="constellation-panel">
+            <div class="title-pills" id="title-pills" role="group" aria-label="Список титулов"></div>
+            <noscript><p class="noscript">Для примерки титулов нужен JavaScript.</p></noscript>
+          </div>
+
+          <aside class="try-on">
+            <p class="try-caption">предпросмотр в чате</p>
+            <div class="chat-window" aria-hidden="true">
+              <div class="chat-line">
+                <span class="chat-nick" id="chat-nick">Steve</span>
+                <span class="chat-title" id="chat-title">тгк @aeternaserver</span>
+                <span class="chat-arrow">→</span>
+                <span class="chat-message">привет</span>
+              </div>
+              <div class="chat-line">
+                <span class="chat-nick">Alex</span>
+                <span class="chat-arrow">→</span>
+                <span class="chat-message">го строить портал?</span>
+              </div>
+            </div>
+
+            <label class="nick-field" for="nick-input">
+              <span>твой ник</span>
+              <input id="nick-input" type="text" maxlength="16" value="Steve" pattern="[A-Za-z0-9_]{1,16}" title="Только латинские буквы, цифры и подчёркивание, до 16 символов" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="latin">
+            </label>
+
+            <div class="selected-title">
+              <div>
+                <p class="selected-caption">выбранный титул</p>
+                <p class="selected-name" id="selected-name">тгк @aeternaserver</p>
+              </div>
+              <p class="selected-price" id="selected-price">99 ₽</p>
+            </div>
+            <p class="selected-desc" id="selected-desc">Титул для тех, кто всегда на связи. Мягкое голубое свечение и @aeternaserver в конце ника.</p>
+
+            <a class="button button-light" id="order-link" href="https://t.me/aeternaserver" target="_blank" rel="noopener">Заказать в Telegram</a>
+            <p class="fineprint">Купленный титул остаётся навсегда. Активный можно менять командой <span>/donate</span>. Кастомный титул обсуждается отдельно.</p>
+            <p class="sr-only" id="try-status" aria-live="polite"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto section" id="world" aria-labelledby="world-title">
+      <div class="section-head">
+        <p class="eyebrow">режим SMP</p>
+        <h2 id="world-title">Общий мир<br><em>без сезонных вайпов.</em></h2>
+        <p class="acronym">SMP (Survival Multiplayer) — игровой режим выживания с общим постоянным миром.</p>
+      </div>
+
+      <div class="manifesto-grid">
+        <div class="manifesto-quote">
+          <p>Правила одинаковы для всех игроков.</p>
+        </div>
+        <div class="manifesto-body">
+          <p>В режиме выживания SMP — общий мир без сезонных вайпов. Постройки, дороги и история игроков остаются в игре.</p>
+          <p>Ресурсы и игровые преимущества не продаются. Донат ограничен косметическими титулами для чата и списка игроков.</p>
+        </div>
+      </div>
+
+      <ul class="facts" aria-label="Коротко о сервере">
+        <li>
+          <span class="fact-num">100</span>
+          <span>максимально игроков онлайн на SMP</span>
+        </li>
+        <li>
+          <span class="fact-num">1.13+</span>
+          <span>Java Edition</span>
+        </li>
+      </ul>
+
+      <div class="principles">
+        <article>
+          <h3>Один мир</h3>
+          <p>Общая история без сезонных вайпов и обязательных сбросов.</p>
+        </article>
+        <article>
+          <h3>Равный старт</h3>
+          <p>Все этапы открываются одновременно для всех игроков. Никакого раннего незерита, элитр и зелий.</p>
+        </article>
+        <article>
+          <h3>Говори живым голосом</h3>
+          <p>Голосовой чат по расстоянию: слышно тех, кто рядом. Установи Simple Voice Chat и нажми V в игре.</p>
+          <p class="voice-help">Если голосовой чат не подключается, для соединения может понадобиться VPN.</p>
+        </article>
+        <article>
+          <h3>Честная игра</h3>
+          <p>Без читов и нечестных преимуществ. Нарушения разбирает Персонал.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="phases section" id="phases" aria-labelledby="phases-title">
+      <div class="section-head two">
+        <div>
+          <p class="eyebrow">режим выживания · фазы</p>
+          <h2 id="phases-title">Этапы<br><em>открытия сервера.</em></h2>
+        </div>
+        <p class="section-note">Измерения и ключевые предметы открываются по расписанию. Доступ к каждому этапу у всех игроков появляется одновременно.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="phase phase-start" data-phase-date="2027-01-01T20:00:00+03:00">
+          <div class="phase-marker" aria-hidden="true"><span></span></div>
+          <div class="phase-date">
+            <span class="phase-day">01.01</span>
+            <span class="phase-year">2027 · 20:00 МСК</span>
+          </div>
+          <div class="phase-info">
+            <h3>Старт</h3>
+            <p>Верхний мир, первые дома и общий спавн. Начало общей истории.</p>
+          </div>
+          <span class="phase-count" data-countdown></span>
+        </li>
+        <li class="phase phase-nether" data-phase-date="2027-01-31T20:00:00+03:00">
+          <div class="phase-marker" aria-hidden="true"><span></span></div>
+          <div class="phase-date">
+            <span class="phase-day">31.01</span>
+            <span class="phase-year">2027 · 20:00 МСК</span>
+          </div>
+          <div class="phase-info">
+            <h3>Нижний мир и варка зелий</h3>
+            <p>Открываются Нижний мир и варка зелий.</p>
+          </div>
+          <span class="phase-count" data-countdown></span>
+        </li>
+        <li class="phase phase-end" data-phase-date="2027-03-02T20:00:00+03:00">
+          <div class="phase-marker" aria-hidden="true"><span></span></div>
+          <div class="phase-date">
+            <span class="phase-day">02.03</span>
+            <span class="phase-year">2027 · 20:00 МСК</span>
+          </div>
+          <div class="phase-info">
+            <h3>Энд и элитры</h3>
+            <p>Открывается путь в Энд, становятся доступны элитры.</p>
+          </div>
+          <span class="phase-count" data-countdown></span>
+        </li>
+      </ol>
+
+      <p class="phase-foot"><span>В игре даты всегда под рукой:</span> <code>/phase</code></p>
+    </section>
+
+    <section class="join section" id="join" aria-labelledby="join-title">
+      <div class="section-head two">
+        <div>
+          <p class="eyebrow">как зайти</p>
+          <h2 id="join-title">Подключение<br><em>за три шага.</em></h2>
+        </div>
+        <p class="section-note">Нужна Minecraft Java Edition версии 1.13 или новее. Поддерживаются клиенты до 1.21.11.</p>
+      </div>
+
+      <div class="join-grid">
+        <article class="join-step">
+          <span class="step-num">1</span>
+          <h3>Запусти игру</h3>
+          <p>Minecraft Java Edition 1.13+ - подойдёт любой клиент до 1.21.11.</p>
+        </article>
+        <article class="join-step">
+          <span class="step-num">2</span>
+          <h3>Добавь сервер</h3>
+          <p>В списке серверов укажи <button class="inline-copy" type="button" data-copy-ip title="Скопировать IP">aeterna.fun</button>.</p>
+        </article>
+        <article class="join-step">
+          <span class="step-num">3</span>
+          <h3>Заходи 01.01.2027</h3>
+          <p>Открытие в 20:00 МСК. Первые часы - лучшее время, чтобы найти соседей.</p>
+        </article>
+      </div>
+
+      <div class="join-card">
+        <div class="join-card-copy">
+          <p class="join-card-label">IP сервера</p>
+          <p class="join-card-ip">aeterna.fun</p>
+          <p class="join-card-sub">Скопируй адрес и добавь его в список серверов Minecraft.</p>
+        </div>
+        <div class="join-card-actions">
+          <button class="button button-paper" type="button" data-copy-ip>Скопировать IP</button>
+          <a class="join-card-link" href="https://t.me/aeternaserver" target="_blank" rel="noopener">Новости в Telegram</a>
+        </div>
+      </div>
+
+      <p class="voice-note">Для голосового чата установи <a href="https://modrinth.com/plugin/simple-voice-chat" target="_blank" rel="noopener">Simple Voice Chat</a> и нажми V в игре.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/brand-icon.png" width="40" height="40" alt="">
+        <p class="footer-word">Aeterna</p>
+        <p class="footer-tag">SMP · Java 1.13+ · aeterna.fun</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://t.me/aeternaserver" target="_blank" rel="noopener">
+          <span>Telegram</span>
+          <small>https://t.me/aeternaserver</small>
+        </a>
+        <a href="https://www.tiktok.com/@server.aeterna" target="_blank" rel="noopener">
+          <span>TikTok</span>
+          <small>@server.aeterna</small>
+        </a>
+        <a href="mailto:support@aeterna.fun">
+          <span>Поддержка</span>
+          <small>support@aeterna.fun</small>
+        </a>
+        <a href="privacy.html">
+          <span><u>Политика конфиденциальности</u></span>
+        </a>
+        <a href="terms.html">
+          <span><u>Пользовательское соглашение</u></span>
+        </a>
+      </div>
+
+      <div class="footer-meta">
+        <p class="footer-domain">aeterna.fun</p>
+        <p>© 2026 Aeterna. Титулы - косметика.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <template id="tpl-rules">
+    <div class="rules-content">
+            <h3>§1 ОБЩИЕ ПОЛОЖЕНИЯ</h3>
+            <p><strong>1.1</strong> Незнание правил не освобождает от ответственности.</p>
+            <p><strong>1.2</strong> Все игроки обязаны соблюдать действующие правила.</p>
+            <p><strong>1.3</strong> Администрация и Персонал не несут ответственности за действия игроков и участников Персонала, а также за потерю игровых ценностей вследствие нарушения правил, ошибок игроков или технических сбоев.</p>
+            <p><strong>1.4</strong> Администрация вправе изменять правила без предварительного уведомления.</p>
+            <p><strong>1.5</strong> В спорных ситуациях окончательное решение принимает Администрация.</p>
+            <p><strong>1.6</strong> Администрация и Персонал не гарантируют бесперебойную работу сервисов и не несут ответственности за ущерб от технических сбоев, ошибок ПО или внешних факторов.</p>
+            <hr>
+            <h3>§2 АККАУНТ</h3>
+            <p><strong>2.1</strong> Продажа и передача аккаунта третьим лицам запрещены.</p>
+            <p><strong>2.2</strong> Администрация и Персонал не переносят игровые ценности, валюту, привилегии или услуги между аккаунтами.</p>
+            <p><strong>2.3</strong> Владелец несёт полную ответственность за все действия, совершённые с его аккаунта.</p>
+            <p><strong>2.4</strong> Никнейм не должен содержать нецензурную лексику, оскорбления или их завуалированные формы, а также имитировать никнеймы Администрации/Персонала или иным образом вводить в заблуждение относительно принадлежности к ним. Наказание: блокировка аккаунта.</p>
+            <p><strong>2.5</strong> Администрация вправе внести пользователя в чёрный список по причинам, не указанным в правилах.</p>
+            <p><strong>Примечание:</strong> за нарушение любого пункта раздела аккаунт может быть заблокирован.</p>
+            <hr>
+            <h3>§3 ПРАВИЛА ЧАТА</h3>
+            <p><strong>3.1</strong> Ответственность за сообщения несёт владелец аккаунта.</p>
+            <p><strong>3.2</strong> Оскорбления, унижения и провокации в адрес игроков, Персонала и Администрации запрещены - как умышленные, так и непреднамеренные. Наказание: предупреждение или мут до 20 минут.</p>
+            <p><strong>3.3</strong> Оскорбления, насмешки и провокации, связанные с родственниками, запрещены. Наказание: мут до 3 часов.</p>
+            <p><strong>3.4</strong> Флуд и спам запрещены. Наказание: предупреждение или мут до 30 минут.</p>
+            <p><strong>3.5</strong> Подстрекательство к нарушению правил запрещено. Наказание: мут до 30 минут.</p>
+            <p><strong>3.6</strong> Запрещено вызывать игроков на проверку на запрещённое ПО, если вы не являетесь Персоналом. Наказание: мут до 30 минут.</p>
+            <p><strong>3.7</strong> Разжигание межнациональной розни, расизм и провокации на этой почве запрещены. Наказание: мут от 1 часа (срок может быть увеличен Персоналом).</p>
+            <p><strong>3.8</strong> Оскорбления или провокации в адрес Персонала запрещены. Наказание: мут до 1 часа, бан до 30 минут или предупреждение.</p>
+            <p><strong>3.9</strong> Реклама сторонних проектов, клиентов и модификаций (кроме разрешённых по п. 4.1) запрещена. Наказание: бессрочный бан или бессрочный мут.</p>
+            <p><strong>3.10</strong> Оскорбления проекта или Администрации запрещены. Наказание: бан до 3 часов.</p>
+            <p><strong>Примечание:</strong> окончательное наказание по всем пунктам раздела определяет Персонал или Администрация.</p>
+            <hr>
+            <h3>§4 ИГРОВЫЕ ПРАВИЛА</h3>
+            <p><strong>4.1</strong> Использование читов и неразрешённых модификаций запрещено. Полный перечень разрешённых и запрещённых модификаций - на странице site.aeterna.space/mods.</p>
+            <p><strong>4.2</strong> Умышленный союз с игроком, использующим запрещённое ПО, запрещён. Неумышленное взаимодействие с нарушителем нарушением не считается - решение принимает Персонал. Наказание: бан на 30 дней или бессрочный бан.</p>
+            <p><strong>4.3</strong> Строительство непристойных объектов и умышленная порча архитектуры запрещены (гриферство данным пунктом не регулируется). Наказание: бан до 2 дней.</p>
+            <p><strong>4.4</strong> Препятствование работе Персонала запрещено. Наказание: случайная телепортация, бан до 30 минут или предупреждение.</p>
+            <p><strong>4.5</strong> Лаг-машины и любые постройки, нарушающие стабильность сервера, запрещены. Наказание: бессрочный бан и удаление постройки.</p>
+            <p><strong>4.6</strong> Систематическое нарушение правил и умышленное вредительство запрещены. Наказание: бан до 30 дней, бессрочный бан или бессрочный мут.</p>
+            <p><strong>4.7</strong> Распространение информации, нарушающей законодательство РФ, запрещено. Наказание: бессрочная блокировка аккаунта.</p>
+            <p><strong>4.8</strong> Игрок обязан уважительно относиться к себе, другим игрокам и Персоналу.</p>
+            <hr>
+            <h3>§5 ПРАВИЛА ДЛЯ ПЕРСОНАЛА</h3>
+            <p><strong>5.1</strong> Каждый участник Персонала обязан иметь доказательства каждого выданного наказания.</p>
+            <p><strong>5.2</strong> Администрация не входит в состав Персонала.</p>
+            <p><strong>5.3</strong> Состав Персонала может изменяться без предварительного уведомления. Администрация вправе в любое время назначить, снять или изменить полномочия любого участника Персонала.</p>
+            <p><strong>5.4</strong> Злоупотребление и превышение служебных полномочий запрещены.</p>
+            <p><strong>5.5</strong> Участник Персонала обязан знать действующие правила, уважительно относиться к игрокам, коллегам и себе, соблюдать права игроков и представлять проект перед игроками. Он несёт личную ответственность за свои действия.</p>
+            <p><strong>5.6</strong> Наказание участника Персонала определяется Администрацией индивидуально.</p>
+            <p><strong>5.7</strong> Участникам Персонала запрещено вмешиваться в игровой процесс выживания: выдавать предметы из творческого режима, изменять предметы и их NBT-данные, использовать телепортацию в личных целях (телепортация разрешена только для модерации). Просьбы о телепортации могут повлечь мут для игрока. Пункт обжалованию не подлежит.</p>
+            <p><strong>5.8</strong> Выдача некорректного наказания запрещена (недостаточно доказательств / нет доказательств). Наказание: бан на 4 часа.</p>
+            <hr>
+            <h3>§6 ЗАКЛЮЧИТЕЛЬНОЕ ПОЛОЖЕНИЕ</h3>
+            <p>Администрация вправе применять санкции за действия, прямо не описанные в правилах, если они наносят ущерб проекту. Вид и срок наказания определяются индивидуально.</p>
+          </div>
+  </template>
+
+  <template id="tpl-mods">
+    <div class="rules-content">
+            <h3>Разрешённые моды и клиенты</h3>
+            <ul>
+              <li>Мини-карты любые (в том числе встроенные в LabyMod, Lunar Client, а также отдельные моды).</li>
+              <li>Клиенты: LabyMod, Lunar Client, Badlion Client, Feather Client и аналоги - разрешены при условии, что их дополнительные функции не нарушают правила (запрещены только читерские модули внутри них).</li>
+              <li>Визуальные клиенты и моды для улучшения графики/интерфейса (не дающие игрового преимущества): FeverVisuals, LuminarVisuals, Ascart, KastrixVisuals, SimpleVisuals, PulseVisuals.</li>
+              <li>Моды для записи игры (ReplayMod, IsometricRender, CmdCam, Flashback).</li>
+              <li>Моды, отключающие урон по союзникам (например, Don't Hit Teammates, Dont Heat Teammates).</li>
+              <li>Моды, не дающие преимущества: шейдеры, оптимизация (OptiFine, Sodium), улучшение интерфейса (без автоматизации).</li>
+            </ul>
+            <p>Примечание: использование любых разрешённых модов и клиентов с активацией читерских функций (XRay, автокликер, обход античита и т.п.) приравнивается к использованию запрещённого ПО и карается баном.</p>
+            <h3>Запрещённые моды и клиенты</h3>
+            <ul>
+              <li>Моды для автоматической добычи и использования ресурсов без участия игрока: AutoMining, Автокликер, ReplantingCrops, AutoHarvest, Reap, Tweakeroo (если используется для автоматизации), AutoFish, Accurate Block Placement, Baritone.</li>
+              <li>Моды для подсветки игроков/мобов/блоков/предметов вне зоны видимости (кроме обычных мини-карт): Player Spotlight, AucHelper, ChestTracker, Friend Highlighter, Donut Auctions, XRay, DiamondGen, FreeCam, BaseFinder, TrueSight, Neat, ChunkAnimator, MobHealthBar, Litematica/Schematica (если используются для копирования в реальном времени), block-entity-tooltip (если показывает скрытые данные), Better PVP, RemoveBlindness и аналоги.</li>
+              <li>Моды для автоматизации ПВП, использования предметов, доступа к инвентарю без открытия: InventoryControlTweaks, AutoLeave, Foodslot, Quickstack, ItemSwap, AutoTool, Movement in GUI, FasterBlockPlacement, Firework Helper, Effortless Building, InvMove, Inventory Profiles Next (если дают преимущество).</li>
+              <li>Моды, изменяющие условия PvP в свою пользу (кроме отключения урона по союзникам): CleanCut, AutoAttack, AutoAim.</li>
+            </ul>
+            <p>Любые другие моды и клиенты, которые явно предоставляют нечестное преимущество (определяется администрацией).</p>
+          </div>
+  </template>
+
+  <template id="tpl-launcher">
+    <p>Отдельный сайт Aeterna Launcher появится позже. Пока подключайся из обычного Minecraft Java 1.13+ по адресу aeterna.fun.</p>
+  </template>
+
+  <dialog class="info-dialog" id="info-dialog" aria-labelledby="info-title">
+    <div class="info-dialog-head">
+      <h2 id="info-title"></h2>
+      <button class="info-close" type="button" data-close-info aria-label="Закрыть окно">&times;</button>
+    </div>
+    <div class="info-dialog-body" id="info-body"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

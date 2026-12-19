@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Aeterna - лаунчер Minecraft Java Edition со своими сборками, модами, входом через Microsoft и бесплатным ИИ-помощником." />
+  <title>Aeterna - лаунчер Minecraft</title>
+  <link rel="icon" type="image/svg+xml" href="favicon-v3.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <video id="bgVideo" autoplay muted loop playsinline></video>
+  <canvas id="bg"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress" id="progress"></div>
+
+  <div class="navstrip">
+    <a class="logo" href="#top"><img class="logo-mark" src="favicon-v3.svg" alt="" /><b>Aeterna</b></a>
+    <nav>
+      <a href="#features">Возможности</a>
+      <a href="#screens">Скриншоты</a>
+      <a href="#opensource">Исходный код</a>
+      <a href="#download">Скачать</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn ghost" id="backHome" href="../">← Вернуться на главную</a>
+      <a class="btn ghost" href="https://t.me/aeternacom" target="_blank" rel="noopener">Telegram</a>
+      <a class="btn primary" href="#download">Скачать</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy reveal">
+        <span class="pill"><span class="dot"></span> v0.1.2 · бесплатно и без регистрации</span>
+        <h1>Aeterna<br /><span>Launcher</span></h1>
+        <p class="lead">Свои сборки, меню установки модов, вход через Microsoft и бесплатный ИИ-помощник. Всё в одном лаунчере.</p>
+        <div class="cta">
+          <a class="btn primary big" href="#download">Скачать для Windows</a>
+          <a class="btn ghost big" href="#screens">Смотреть скрины</a>
+        </div>
+        <div class="meta-row"><span>Windows 10/11</span><i></i><span>RU / EN</span><i></i><span>Black / White</span><i></i><span>60 FPS</span></div>
+      </div>
+      <div class="hero-shot reveal" id="heroScreenshot">
+        <div class="shot-window">
+          <img src="screens/home.png" alt="Главная лаунчера Aeterna" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <span class="kicker">Возможности</span>
+        <h2>Собрано для тех, кто играет</h2>
+        <p>Тот же интерфейс, что в лаунчере: чёрный фон, тонкие линии, плавные движения и ничего лишнего.</p>
+      </div>
+      <div class="features">
+        <article class="feature reveal"><span class="ficon">▦</span><h3>Свои сборки</h3><p>Отдельная папка для каждой версии: свои моды, загрузчик, память и настройки запуска.</p></article>
+        <article class="feature reveal"><span class="ficon">◈</span><h3>Меню установки модов</h3><p>Каталог Modrinth прямо в лаунчере: моды, модпаки и ресурспаки в одном месте.</p></article>
+        <article class="feature reveal"><span class="ficon">⚿</span><h3>Вход через Microsoft</h3><p>Official-окно входа, выбор аккаунта, согласие и локальное сохранение профиля.</p></article>
+        <article class="feature reveal"><span class="ficon">✦</span><h3>ИИ-помощник</h3><p>Бесплатный чат по Minecraft, разбор crash-логов и сборка сборок по запросу - без API-ключей.</p></article>
+        <article class="feature reveal"><span class="ficon">◐</span><h3>Discord RPC</h3><p>«Играет в Minecraft» и кнопка Telegram. Никаких статусов «На главной» и «В настройках».</p></article>
+        <article class="feature reveal"><span class="ficon">◑</span><h3>Темы и языки</h3><p>Монохромная чёрная тема по умолчанию, светлый вариант и полный перевод RU / EN.</p></article>
+        <article class="feature reveal"><span class="ficon">↑</span><h3>Автообновления</h3><p>Проверка релизов на GitHub, список изменений и обновление в один клик.</p></article>
+        <article class="feature reveal"><span class="ficon">⌘</span><h3>Плавный моушен</h3><p>Мягкие переходы, ограничение 60 FPS и аккуратные состояния всех интерактивных элементов.</p></article>
+      </div>
+    </section>
+
+    <section class="section open-source" id="opensource">
+      <div class="open-card reveal">
+        <span class="kicker">Открытый код</span>
+        <h2>Полностью открытый<br /><span>исходный код!</span></h2>
+        <p>Весь код лаунчера лежит на GitHub. Смотри, как всё работает, проверяй важные места и предлагай свои изменения - ничего не спрятано.</p>
+        <a class="btn primary big" href="https://github.com/inczov/aeterna-launcher" target="_blank" rel="noopener">Открыть GitHub</a>
+        <div class="open-code" aria-hidden="true">git clone https://github.com/inczov/aeterna-launcher.git</div>
+      </div>
+    </section>
+
+    <section class="section alt" id="screens">
+      <div class="section-head reveal">
+        <span class="kicker">Интерфейс</span>
+        <h2>Каждый раздел - живой скрин</h2>
+        <p>Не нарисованные макеты, а реальные снимки лаунчера. Переключай вкладки.</p>
+      </div>
+      <div class="tabs reveal" id="tabs"></div>
+      <div class="screen-frame reveal">
+        <img id="screenImage" src="screens/home.png" alt="Скриншот лаунчера" />
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="download reveal">
+        <div>
+          <span class="kicker">Скачать</span>
+          <h2>Готово к игре</h2>
+          <p>Скачай лаунчер, войди через Microsoft или создай локальный профиль и запускай Minecraft. Всё бесплатно и без регистрации.</p>
+          <div class="cta"><a class="btn primary big" href="#">Скачать .exe</a><a class="btn ghost big" href="https://github.com/inczov/aeterna-launcher" target="_blank" rel="noopener">Исходный код</a></div>
+        </div>
+        <div class="req">
+          <div><span>Версия</span><b>v0.1.2</b></div>
+          <div><span>ОС</span><b>Windows 10/11</b></div>
+          <div><span>Java</span><b>ставится автоматически</b></div>
+          <div><span>Вес</span><b>~120 МБ</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="faq">
+      <div class="section-head reveal"><span class="kicker">FAQ</span><h2>Частые вопросы</h2></div>
+      <div class="faq reveal">
+        <details open><summary>Нужен ли Microsoft-аккаунт?</summary><p>Нет. Можно войти через официальный аккаунт Microsoft или создать локальный профиль для одиночной игры.</p></details>
+        <details><summary>Это бесплатно?</summary><p>Да. Лаунчер и все функции бесплатны. ИИ-помощник работает через бесплатные источники без ключей.</p></details>
+        <details><summary>Можно ли играть с модами?</summary><p>Да: Fabric, Quilt, Forge, NeoForge и Forge + OptiFine. Моды качаются только под версию вашей сборки.</p></details>
+        <details><summary>Где хранятся сборки?</summary><p>Локально на компьютере в папке instances - без облачных аккаунтов и синхронизации.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-brand"><img class="logo-mark" src="favicon-v3.svg" alt="" /><b>Aeterna</b><span>Лаунчер Minecraft Java Edition</span></div>
+    <div class="foot-links"><a href="https://github.com/inczov/aeterna-launcher" target="_blank" rel="noopener">GitHub</a><a href="https://t.me/aeternacom" target="_blank" rel="noopener">Telegram</a><a href="#top">Наверх</a></div>
+    <span class="copy">© 2026 Aeterna. Не аффилировано с Mojang или Microsoft.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
