@@ -86,10 +86,14 @@ let mouseX = 0
 let mouseY = 0
 let videoTime = 0
 const progress = document.getElementById('progress')
+const cursorGlow = document.getElementById('cursorGlow')
 window.addEventListener('scroll', () => { scrollY = window.scrollY }, { passive: true })
 window.addEventListener('mousemove', (e) => {
   mouseX = (e.clientX / window.innerWidth - 0.5) * 2
   mouseY = (e.clientY / window.innerHeight - 0.5) * 2
+  cursorGlow.classList.add('on')
+  cursorGlow.style.left = `${e.clientX}px`
+  cursorGlow.style.top = `${e.clientY}px`
 })
 
 function parallax() {
