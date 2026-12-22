@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Aeterna - лаунчер Minecraft Java Edition со своими сборками, модами и входом через Microsoft." />
+  <title>Aeterna - лаунчер Minecraft</title>
+  <link rel="icon" type="image/svg+xml" href="favicon-v3.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <video id="bgVideo" autoplay muted loop playsinline preload="auto"></video>
+  <canvas id="bg"></canvas>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress" id="progress"></div>
+
+  <div class="navstrip">
+    <a class="logo" href="#top"><img class="logo-mark" src="favicon-v3.svg" alt="" /><b>Aeterna</b></a>
+    <nav>
+      <a href="#features">Возможности</a>
+      <span class="btn primary disabled">Скачивание временно недоступно</span>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-copy reveal">
+        <h1>Aeterna<br />Launcher</h1>
+        <p class="lead">Свои сборки, меню установки модов и вход через Microsoft. Всё в одном лаунчере.</p>
+        <div class="cta">
+          <span class="btn primary big disabled">Скачивание временно недоступно</span>
+        </div>
+      </div>
+      <div class="hero-shot reveal" id="heroScreenshot">
+        <div class="shot-window">
+          <img src="screens/home.png" alt="Главная лаунчера Aeterna" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head reveal">
+        <span class="kicker">Возможности</span>
+        <h2>Собрано для тех, кто играет</h2>
+        <p>Тот же интерфейс, что в лаунчере: чёрный фон, тонкие линии, плавные движения и ничего лишнего.</p>
+      </div>
+      <div class="features">
+        <article class="feature reveal"><span class="ficon">▦</span><h3>Свои сборки</h3><p>Отдельная папка для каждой версии: свои моды, загрузчик, память и настройки запуска.</p></article>
+        <article class="feature reveal"><span class="ficon">◈</span><h3>Меню установки модов</h3><p>Каталог Modrinth прямо в лаунчере: моды, модпаки и ресурспаки в одном месте.</p></article>
+        <article class="feature reveal"><span class="ficon">⚿</span><h3>Вход через Microsoft</h3><p>Official-окно входа, выбор аккаунта, согласие и локальное сохранение профиля.</p></article>
+        <article class="feature reveal"><span class="ficon">◐</span><h3>Discord RPC</h3><p>«Играет в Minecraft» и кнопка Telegram. Никаких статусов «На главной» и «В настройках».</p></article>
+        <article class="feature reveal"><span class="ficon">◑</span><h3>Темы и языки</h3><p>Монохромная чёрная тема по умолчанию, светлый вариант и полный перевод RU / EN.</p></article>
+        <article class="feature reveal"><span class="ficon">↑</span><h3>Автообновления</h3><p>Проверка обновлений, список изменений и обновление в один клик.</p></article>
+        <article class="feature reveal"><span class="ficon">⌘</span><h3>Плавный моушен</h3><p>Мягкие переходы, ограничение 60 FPS и аккуратные состояния всех интерактивных элементов.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="download reveal">
+        <div>
+          <span class="kicker">Скачать</span>
+          <h2>Готово к игре</h2>
+          <p>Скачай лаунчер, войди через Microsoft или создай локальный профиль и запускай Minecraft. Всё бесплатно и без регистрации.</p>
+          <div class="cta"><span class="btn primary big disabled">Скачивание временно недоступно</span></div>
+        </div>
+        <div class="req">
+          <div><span>Версия</span><b>v0.1.2</b></div>
+          <div><span>Java</span><b>ставится автоматически</b></div>
+          <div><span>Вес</span><b>~120 МБ</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-head reveal"><span class="kicker">о лаунчере</span><h2>Про Aeterna Launcher подробно</h2><p>Коротко о самом лаунчере. Если хочется разобраться перед установкой.</p></div>
+      <div class="faq reveal">
+        <details open>
+          <summary>Что такое Aeterna Launcher?</summary>
+          <p>Aeterna Launcher - независимый русскоязычный лаунчер для Minecraft: Java Edition. Он объединяет запуск игры, отдельные папки для сборок, установку модов, выбор аккаунта и проверку обновлений.</p>
+          <p>Лаунчер не требует регистрации на сайте, не содержит подписки и не продаёт аккаунты Minecraft. По вопросам работы лаунчера можно писать на support@aeterna.fun.</p>
+        </details>
+        <details>
+          <summary>Как устроены сборки и моды?</summary>
+          <p>Каждая сборка хранится в отдельной папке на компьютере, со своими файлами, настройками и мирами. Облачного профиля и синхронизации между устройствами нет.</p>
+          <p>Поддерживаются загрузчики Fabric, Quilt, Forge, NeoForge и Forge + OptiFine. Моды подбираются под версию конкретной сборки. Java при необходимости ставится автоматически.</p>
+        </details>
+        <details>
+          <summary>Какие возможности есть в интерфейсе?</summary>
+          <p>Чёрная тема по умолчанию и светлый вариант, полный перевод RU / EN, встроенная проверка обновлений со списком изменений и Discord RPC со статусом игры и кнопкой перехода в Telegram.</p>
+          <p>Лаунчер рассчитан на настольные компьютеры. Точный список поддерживаемых систем и требования будут опубликованы вместе с возвратом скачивания.</p>
+        </details>
+        <details>
+          <summary>Правовая информация</summary>
+          <p>Aeterna Launcher - независимый проект. Мы не связаны с Mojang Studios или Microsoft Corporation, не одобрены и не поддерживаемся ими. Minecraft, Minecraft: Java Edition и связанные с ними названия и товарные знаки принадлежат их правообладателям и упоминаются только для описания совместимости. Остальные упомянутые названия принадлежат их владельцам.</p>
+          <p>Материалы этой страницы носят информационный характер. Использование лаунчера регулируется пользовательским соглашением, опубликованным на aeterna.fun.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section alt" id="faq">
+      <div class="section-head reveal"><span class="kicker">FAQ</span><h2>Частые вопросы</h2></div>
+      <div class="faq reveal">
+        <details open><summary>Что такое Aeterna Launcher?</summary><p>Это лаунчер для запуска Minecraft: Java Edition со своими сборками, установкой модов и входом через Microsoft или локальный профиль. Лаунчер не требует регистрации на сайте.</p></details>
+        <details><summary>Нужен ли Microsoft-аккаунт?</summary><p>Нет. Можно войти через аккаунт Microsoft или создать локальный профиль для одиночной игры.</p></details>
+        <details><summary>Сколько стоит лаунчер?</summary><p>Лаунчер бесплатный, без подписки и скрытых платежей.</p></details>
+        <details><summary>Почему сейчас нельзя скачать?</summary><p>Публикация сборок временно приостановлена. Как только файлы будут готовы, кнопки скачивания снова активируются на этой странице.</p></details>
+        <details><summary>Какие ОС и версии Java поддерживаются?</summary><p>Лаунчер предназначен для настольных компьютеров. Java ставится автоматически при необходимости. Точный список систем и требования будут указаны вместе с публикацией сборок.</p></details>
+        <details><summary>Можно ли играть с модами?</summary><p>Да: Fabric, Quilt, Forge, NeoForge и Forge + OptiFine. Моды подбираются под версию вашей сборки.</p></details>
+        <details><summary>Где хранятся сборки и аккаунты?</summary><p>Сборки хранятся локально на компьютере в папке instances. Нет облачного профиля и синхронизации между устройствами. Данные входа хранятся на вашем устройстве.</p></details>
+        <details><summary>Как обновляется лаунчер?</summary><p>Проверка обновлений встроена: при выходе новой версии лаунчер покажет её номер и список изменений.</p></details>
+        <details><summary>Можно ли менять тему и язык?</summary><p>Да. Чёрная тема по умолчанию, светлый вариант и перевод RU / EN.</p></details>
+        <details><summary>Показывается ли статус в Discord?</summary><p>Да. Discord RPC показывает, что вы играете, и кнопку перехода в Telegram.</p></details>
+        <details><summary>Есть ли регистрация и синхронизация?</summary><p>Нет. Аккаунт на сайте не нужен, сборки и настройки хранятся только локально на вашем компьютере.</p></details>
+        <details><summary>Куда писать, если что-то не работает?</summary><p>На support@aeterna.fun. Опишите, что вы делали и что произошло - постараемся помочь.</p></details>
+        <details><summary>Вы связаны с Mojang или Microsoft?</summary><p>Нет. Aeterna Launcher - независимый проект, мы не одобрены и не поддерживаемся Mojang Studios или Microsoft Corporation. Подробнее - в разделе «Про Aeterna Launcher подробно» выше.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-brand"><img class="logo-mark" src="favicon-v3.svg" alt="" /><b>Aeterna</b><span>Лаунчер Minecraft Java Edition</span></div>
+    <div class="foot-links">
+      <a href="https://t.me/aeternaserver" target="_blank" rel="noopener"><span>Telegram</span><small>https://t.me/aeternaserver</small></a>
+      <a href="https://www.tiktok.com/@server.aeterna" target="_blank" rel="noopener"><span>TikTok</span><small>@server.aeterna</small></a>
+      <a href="mailto:support@aeterna.fun"><span>Поддержка</span><small>support@aeterna.fun</small></a>
+    </div>
+    <span class="copy">© 2026 Aeterna. Не аффилировано с Mojang или Microsoft.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
