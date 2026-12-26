@@ -77,6 +77,16 @@
       colors: ['#ff70c2', '#ff85c9', '#ff9bd1', '#ffb1d9', '#ffc7e1', '#ffdaea', '#ffebf2', '#fff5f8', '#fffafd']
     },
     {
+      id: 'test',
+      name: 'тест',
+      price: 0,
+      free: true,
+      priceLabel: 'Бесплатно',
+      accent: '#a9a5cf',
+      desc: 'Временный бесплатный титул для проверки выдачи. После теста будет удалён.',
+      colors: ['#666492', '#8080aa', '#a9a5cf', '#e6e5ed']
+    },
+    {
       id: 'custom',
       name: 'кастомный титул',
       priceLabel: 'по договорённости',
@@ -415,6 +425,9 @@
       if (title.id === 'custom') {
         orderLink.textContent = 'Заказать кастомный титул';
         orderLink.setAttribute('aria-label', 'Заказать кастомный титул в Telegram');
+      } else if (title.free) {
+        orderLink.textContent = 'Получить бесплатно';
+        orderLink.removeAttribute('aria-label');
       } else {
         orderLink.textContent = 'Оплатить титул';
         orderLink.removeAttribute('aria-label');
@@ -471,7 +484,7 @@
       const response = await fetch(`${PAY_API}/api/payments/create`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ nick, titleId: selectedTitleId })
+        body: JSON.stringify({ nick, titleId: selectedTitleId, ...(titles.find((t) => t.id === selectedTitleId)?.free ? { test: true } : {}) })
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok || !data.pay_url) {
